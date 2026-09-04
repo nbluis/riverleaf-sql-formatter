@@ -27,12 +27,12 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.1.0",
-    "@types/vscode": "^1.75.0",
-    "@typescript-eslint/eslint-plugin": "^8.62.1",
+    "@types/node": "^26.2.0",
+    "@types/vscode": "^1.134.0",
+    "@typescript-eslint/eslint-plugin": "^8.67.0",
     "@typescript-eslint/parser": "^8.62.0",
-    "esbuild": "^0.28.1",
-    "eslint": "^10.6.0",
-    "typescript": "^6.0.3"
+    "esbuild": "^0.28.2",
+    "eslint": "^10.8.1",
+    "typescript": "^7.0.2"
   }
 }
